@@ -1,0 +1,41 @@
+{
+    "jadwal_krs": {
+      "periode": "1 – 7 September",
+      "media": "Portal Akademik Kampus"
+    },
+  
+    "cara_krs": {
+      "langkah": [
+        "Login ke portal akademik",
+        "Pilih menu KRS",
+        "Pilih mata kuliah",
+        "Simpan dan cetak KRS"
+      ]
+    },
+  
+    "syarat_skripsi": {
+      "min_sks": 120,
+      "min_ipk": 2.75
+    },
+  
+    "jadwal_ujian": {
+      "uts": "Minggu ke-8 perkuliahan",
+      "uas": "Akhir semester"
+    },
+  
+    "cuti_kuliah": {
+      "max_semester": 2,
+      "pengajuan": "Portal Akademik"
+    },
+  
+    "biaya_kuliah": {
+      "jenis": "UKT",
+      "waktu_bayar": "Sebelum pengisian KRS"
+    },
+  
+    "kontak_baa": {
+      "email": "akademik@kampus.ac.id",
+      "telepon": "021-12345678"
+    }
+  }
+  

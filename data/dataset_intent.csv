@@ -1,0 +1,64 @@
+text,intent
+kapan krs dibuka,jadwal_krs
+jadwal pengisian krs,jadwal_krs
+krs mulai tanggal berapa,jadwal_krs
+kapan bisa ambil krs,jadwal_krs
+informasi jadwal krs,jadwal_krs
+jadwal krs semester ini,jadwal_krs
+waktu pengisian krs,jadwal_krs
+
+bagaimana cara mengisi krs,cara_krs
+panduan pengisian krs online,cara_krs
+cara ambil mata kuliah,cara_krs
+langkah mengisi krs mahasiswa,cara_krs
+krs diisi lewat apa,cara_krs
+proses pengisian krs,cara_krs
+tutorial pengisian krs,cara_krs
+
+apa syarat mengambil skripsi,syarat_skripsi
+minimal sks untuk skripsi,syarat_skripsi
+berapa sks agar bisa skripsi,syarat_skripsi
+syarat daftar skripsi,syarat_skripsi
+ketentuan skripsi mahasiswa,syarat_skripsi
+skripsi bisa diambil semester berapa,syarat_skripsi
+persyaratan mengambil skripsi,syarat_skripsi
+
+kapan uts dimulai,jadwal_ujian
+jadwal uas semester ini,jadwal_ujian
+ujian akhir semester kapan,jadwal_ujian
+jadwal ujian mahasiswa,jadwal_ujian
+pelaksanaan uts kapan,jadwal_ujian
+pelaksanaan uas kapan,jadwal_ujian
+
+bagaimana cara cuti kuliah,cuti_kuliah
+prosedur pengajuan cuti,cuti_kuliah
+syarat cuti akademik,cuti_kuliah
+cara izin tidak kuliah satu semester,cuti_kuliah
+pengajuan cuti mahasiswa,cuti_kuliah
+cuti kuliah lewat apa,cuti_kuliah
+
+berapa biaya kuliah,biaya_kuliah
+info ukt semester ini,biaya_kuliah
+biaya kuliah per semester,biaya_kuliah
+pembayaran spp kapan,biaya_kuliah
+cara bayar ukt,biaya_kuliah
+biaya kuliah mahasiswa baru,biaya_kuliah
+
+kontak bagian akademik,kontak_baa
+nomor telepon akademik,kontak_baa
+email bagian akademik,kontak_baa
+hubungi bagian akademik,kontak_baa
+alamat kantor akademik,kontak_baa
+kontak layanan akademik,kontak_baa
+
+halo,salam
+hai,salam
+selamat pagi,salam
+assalamualaikum,salam
+hello,salam
+
+terima kasih,penutup
+makasih,penutup
+terima kasih banyak,penutup
+thanks,penutup
+oke terima kasih,penutup
